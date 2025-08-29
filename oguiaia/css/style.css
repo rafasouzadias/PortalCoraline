@@ -1,0 +1,58 @@
+/* ARQUIVO: css/style.css (VERSÃO FINAL COM TEMA DUAL) */
+:root {
+    --cor-primaria: #8A2BE2; /* Roxo */
+    --cor-fundo-dark: #121212;
+    --cor-fundo-secundaria-dark: #1e1e1e;
+    --cor-borda-dark: #333;
+}
+
+/* --- ESTILOS GERAIS --- */
+.btn-primary { background-color: var(--cor-primaria) !important; border-color: var(--cor-primaria) !important; }
+.btn-primary:hover { background-color: #6a1eae !important; border-color: #6a1eae !important; }
+a { color: var(--cor-primaria); text-decoration: none; }
+a:hover, .nav-link:hover, .navbar-brand:hover, .footer-link:hover { color: #a962f9; }
+
+/* --- SELETOR DE TEMA --- */
+[data-bs-theme="light"] .theme-icon-moon { display: inline-block; }
+[data-bs-theme="light"] .theme-icon-sun { display: none; }
+[data-bs-theme="dark"] .theme-icon-moon { display: none; }
+[data-bs-theme="dark"] .theme-icon-sun { display: inline-block; }
+
+/* --- ESTILOS DO TEMA ESCURO --- */
+[data-bs-theme="dark"] body { background-color: var(--cor-fundo-dark); }
+[data-bs-theme="dark"] .navbar, [data-bs-theme="dark"] footer, [data-bs-theme="dark"] .modal-content, [data-bs-theme="dark"] #cookie-banner, [data-bs-theme="dark"] .swiper-slide, [data-bs-theme="dark"] .tool-card { background-color: var(--cor-fundo-secundaria-dark); }
+[data-bs-theme="dark"] .border-top, [data-bs-theme="dark"] .border-bottom, [data-bs-theme="dark"] .tool-card { border-color: var(--cor-borda-dark) !important; }
+[data-bs-theme="dark"] .ad-leaderboard, [data-bs-theme="dark"] .ad-card { background-color: var(--cor-fundo-dark); border: 2px dashed var(--cor-borda-dark); }
+[data-bs-theme="dark"] .form-control { background-color: #2b3035; border-color: var(--cor-borda-dark); }
+[data-bs-theme="dark"] .form-control:focus { background-color: #2b3035; border-color: var(--cor-primaria); box-shadow: 0 0 0 0.25rem rgba(138, 43, 226, 0.25); }
+[data-bs-theme="dark"] h5 { color: #fff; }
+[data-bs-theme="dark"] .nav-link.active { color: #fff !important; }
+
+/* --- ESTILOS DO TEMA CLARO --- */
+[data-bs-theme="light"] .tool-card, [data-bs-theme="light"] .swiper-slide { background-color: #f8f9fa; border-color: #dee2e6 !important;}
+[data-bs-theme="light"] .modal-body h3 { color: var(--cor-primaria); }
+[data-bs-theme="light"] .ad-card { background-color: #f8f9fa; }
+
+/* --- ESTILOS COMPARTILHADOS --- */
+#typewriter { font-size: 2.5rem; min-height: 80px; font-weight: bold; }
+h2 { font-weight: 300; text-transform: uppercase; letter-spacing: 1px; }
+.tool-card { transition: transform 0.3s, border-color 0.3s; cursor: pointer; display: flex; flex-direction: column; }
+.tool-card:hover { transform: translateY(-5px); border-color: var(--cor-primaria); }
+.card-img-top { width: 60px; height: 60px; object-fit: contain; padding: 5px; }
+.swiper-slide { height: auto; }
+.swiper-button-next, .swiper-button-prev { color: var(--cor-primaria) !important; }
+.swiper-pagination-bullet-active { background-color: var(--cor-primaria) !important; }
+.modal-content { border-top: 4px solid var(--cor-primaria); }
+.modal-body h3, .modal-body h4 { font-size: 1.1rem; margin-top: 1rem; color: var(--cor-primaria);}
+.card-img-container-modal { width: 60px; height: 60px; }
+.card-img-container-modal img { width: 100%; height: 100%; object-fit: contain; }
+.ad-label { font-size: 0.8rem; color: #888; }
+.ad-placeholder { font-weight: bold; }
+#cookie-banner { position: fixed; bottom: 0; left: 0; width: 100%; padding: 1rem; z-index: 2000; transform: translateY(100%); transition: transform 0.5s ease; backdrop-filter: blur(5px); }
+#cookie-banner.visible { transform: translateY(0%); }
+footer h5 { margin-bottom: 1rem; text-transform: uppercase; font-size: 1rem; letter-spacing: .5px; }
+.social-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background-color: rgba(var(--bs-emphasis-color-rgb), 0.1); color: var(--bs-emphasis-color); margin-right: 10px; text-decoration: none; font-weight: bold; transition: background-color 0.3s, color 0.3s; }
+.social-icon:hover { background-color: var(--cor-primaria); color: #fff; }
+.footer-link { transition: padding-left 0.3s; }
+.footer-link:hover { padding-left: 5px; }
+@media (max-width: 768px) { #typewriter { font-size: 2rem; min-height: 80px; } .swiper-button-next, .swiper-button-prev { display: none !important; } }
